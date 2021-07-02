@@ -1,0 +1,19 @@
+name: Wakatime Charts
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */2 * * *"
+
+jobs:
+  update-charts:
+    name: Update wakatime stats charts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: divykj/wakatime-charts@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          BRANCH_NAME: main
+          GITHUB_TOKEN: ${{ secrets.GH_PUBLISH_TOKEN }}
+          # GITHUB_REPOSITORY: mkny/mkny
+          # COMMIT_MESSAGE: 🤖 updating wakatime stats
