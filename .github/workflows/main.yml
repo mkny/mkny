@@ -15,5 +15,5 @@ jobs:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           BRANCH_NAME: main
           GITHUB_TOKEN: ${{ secrets.GH_PUBLISH_TOKEN }}
-          # GITHUB_REPOSITORY: mkny/mkny
+          GITHUB_REPOSITORY: mkny/mkny
           # COMMIT_MESSAGE: 🤖 updating wakatime stats
