@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */2 * * *"
+
+jobs:
+  update-charts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: wakatime-sync
+        uses: superman66/wakatime-sync@v1.0.0
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          GIST_ID: 57fc136c612e3362dc6e217c43865270
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
