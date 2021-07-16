@@ -14,6 +14,6 @@ jobs:
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
-          # BRANCH_NAME: main
+          BRANCH_NAME: main
           # GITHUB_TOKEN: ${{ github.token }}
           # COMMIT_MESSAGE: 🤖 updating wakatime stats
